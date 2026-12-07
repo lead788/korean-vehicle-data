@@ -1,0 +1,53 @@
+{
+  "name": "korean-vehicle-data",
+  "version": "1.0.0",
+  "description": "차량 목록, 차종별 정보, 배출가스 인증, 부품 품번을 조회하는 Node.js 라이브러리 | Korean vehicle catalog, model info, emission certification and parts number lookup.",
+  "keywords": [
+    "korean",
+    "korea",
+    "vehicle-data",
+    "car-specs",
+    "car-parts",
+    "차량제원",
+    "차종정보",
+    "배출가스인증",
+    "부품품번",
+    "자동차부품",
+    "차량목록",
+    "apick"
+  ],
+  "license": "MIT",
+  "author": "APICK (https://apick.app)",
+  "homepage": "https://apick.app/dev_guide/vehicle_catalog?utm_source=npm&utm_medium=lib&utm_campaign=korean-vehicle-data",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lead788/korean-vehicle-data.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lead788/korean-vehicle-data/issues"
+  },
+  "main": "./src/index.cjs",
+  "module": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "sideEffects": false
+}
