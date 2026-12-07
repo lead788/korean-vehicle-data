@@ -1,6 +1,6 @@
 {
   "name": "korean-vehicle-data",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "차량 목록, 차종별 정보, 배출가스 인증, 부품 품번을 조회하는 Node.js 라이브러리 | Korean vehicle catalog, model info, emission certification and parts number lookup.",
   "keywords": [
     "korean",
