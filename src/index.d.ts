@@ -69,6 +69,14 @@ export interface SearchVehiclePartsInput {
 	modelYear?: number;
 	/** 부품 분류입니다. `wheel`·`headlamp`·`taillamp`·`brake`·`filter`·`engine`·`suspension`·`body`·`other` 중 하나이며 한글 이름도 받습니다. */
 	partKind?: string;
+	/** 세부분류입니다. 예: `brake_pad`, `oil_filter`, `wiper`, `belt` 또는 한글 이름(`브레이크 패드`). */
+	subKind?: string;
+	/** 엔진 조건입니다. 예: `GDI`, `디젤`, `하이브리드`, `2.0L`. 적용성 정보에 해당 엔진이 있는 부품만 돌려줍니다. */
+	engine?: string;
+	/** 바디 조건입니다. 예: `SUV`, `세단`, `4door`. */
+	bodyType?: string;
+	/** 트림 조건입니다. 예: `Modern`. 적용성 정보의 트림·옵션 문구에 포함되는지 비교합니다. */
+	trim?: string;
 	/** 한 번에 돌려줄 최대 건수입니다. 기본 50, 최대 500입니다. */
 	limit?: number;
 	/** 건너뛸 건수입니다. 기본 0입니다. 응답의 `다음오프셋`을 그대로 넣습니다. */
